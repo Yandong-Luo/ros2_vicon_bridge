@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>vicon_bridge</name>
+  <version>0.1.0</version>
+  <description>ROS2 bridge that publishes Vicon Tracker subjects as TransformStamped and tf2 broadcasts. Inspired by ethz-asl/vicon_bridge (ROS1).</description>
+  <maintainer email="yluo471@gatech.edu">LunarLab</maintainer>
+  <license>BSD 3-Clause License</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>eigen</depend>
+  <depend>boost</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

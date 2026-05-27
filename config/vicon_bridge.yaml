@@ -1,0 +1,18 @@
+vicon_bridge:
+  ros__parameters:
+    # Vicon Tracker host (ip:port).
+    host: "169.254.170.240:801"
+    # Frame id used for the parent of all published transforms.
+    world_frame: "vicon_world"
+    # Whether to broadcast tf2 transforms in addition to publishing
+    # geometry_msgs/TransformStamped messages.
+    publish_tf: true
+    # Loop rate of the polling timer.  Should match (or exceed) the Vicon
+    # streaming rate.
+    update_rate_hz: 200.0
+    # Subjects to publish.  Each name appears as /vicon/<name>.
+    robot_subjects:
+      - "go2_body"
+    # Single-point (translation-only) subjects.
+    # (Leave the parameter undeclared in YAML — Humble can't type an empty list.
+    # The node's C++ default of an empty vector still applies.)
